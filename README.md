@@ -7,9 +7,6 @@
     <a href="https://eiqmen.com" target="_blank">🌐 Visit Website</a>
   </p>
 
-  <img src="https://img.shields.io/badge/CMS-WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" />
-  <img src="https://img.shields.io/badge/Builder-Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white" />
-
   <p><strong>Technology:</strong> WordPress + Elementor</p>
 
 </div>
